@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO básico (cambia title y description en cada página) -->
+  <title>Academia Conquer - Home</title>
+  <meta name="description" content="Academia Conquer: cursos y blog para aprender desarrollo y más. Descubre nuestros últimos cursos y noticias." />
+
+  <!-- Buenas prácticas -->
+  <meta name="robots" content="index, follow" />
+</head>
+<body>
+  <!-- Header común -->
+  <header>
+    <div>
+      <!-- Si luego descargas el logo, ponlo en /img y cambia el src -->
+      <a href="./index.html" aria-label="Ir a la página de inicio">
+        <img src="./img/conquer.png" alt="Logo Conquer" width="300" />
+      </a>
+    </div>
+
+    <nav aria-label="Menú principal">
+      <ul>
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./quienes-somos.html">Quiénes somos</a></li>
+        <li><a href="./cursos.html">Cursos</a></li>
+        <li><a href="./blog.html">Blog</a></li>
+        <li><a href="./registro.html">Registro</a></li>
+        <li><a href="./login.html">Login</a></li>
+        <li><a href="./contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Contenido principal (cambiará en cada página) -->
+  <main>
+    <!-- HERO: imagen + objetivo de la web -->
+    <section aria-labelledby="sec-objetivo">
+      <h1 id="sec-objetivo">Aprende con Academia Conquer</h1>
+      <figure>
+        <!-- puedes usar imagen temporal y luego reemplazarla -->
+        <img src="./img/hero.jpg" alt="Estudiantes aprendiendo en línea" width="100%" />
+        <figcaption>Formación práctica y directa al grano.</figcaption>
+      </figure>
+      <p>Bienvenido/a a nuestra academia, donde publicamos cursos actualizados y noticias del sector.</p>
+    </section>
+
+    <!-- Resumen de Quiénes somos -->
+    <section aria-labelledby="sec-quienes">
+      <h2 id="sec-quienes">Quiénes somos</h2>
+      <p>Somos un equipo de formadores enfocado en contenidos prácticos. Nuestra misión es ayudarte a crecer con nuestros cursos claros.</p>
+      <p><a href="./quienes-somos.html">Conócenos</a></p>
+    </section>
+    <p>Somos una academia enfocada en cursos prácticos...</p>
+
+    <figure>
+    <img src="./img/conquer.png" alt="Ilustración representando al equipo" width="250">
+    <figcaption>Nuestro equipo comprometido con la enseñanza.</figcaption>
+    </figure>
+
+    <!-- Últimos cursos (2) -->
+    <section aria-labelledby="sec-cursos">
+      <h2 id="sec-cursos">Últimos cursos</h2>
+
+      <article>
+        <h3>HTML desde cero</h3>
+        <p>Aprende la estructura de la web y las etiquetas semánticas.</p>
+        <p><a href="./detalle-curso.html">Ver detalle</a></p>
+      </article>
+
+      <article>
+        <h3>Introducción a Git</h3>
+        <p>Domina el diseño web con CSS y crea páginas atractivas.</p>
+        <p><a href="./detalle-curso.html">Ver detalle</a></p>
+      </article>
+
+      <p><a href="./cursos.html">Ver todos los cursos</a></p>
+    </section>
+
+    <!-- Últimas noticias (2–3) -->
+    <section aria-labelledby="sec-blog">
+      <h2 id="sec-blog">Últimas noticias</h2>
+
+      <article>
+        <h3>Buenas prácticas de accesibilidad</h3>
+        <p>Pequeños cambios que mejoran la experiencia de todos.</p>
+        <p><a href="./detalle-noticia.html">Leer más</a></p>
+      </article>
+
+      <article>
+        <h3>Cómo elegir tu primer lenguaje de programación</h3>
+        <p>Consejos para principiantes sobre qué lenguaje aprender primero.</p>
+        <p><a href="./detalle-noticia.html">Leer más</a></p>
+      </article>
+
+      <article>
+        <h3>Novedades HTML</h3>
+        <p>Repaso de nuevas etiquetas y atributos útiles.</p>
+        <p><a href="./detalle-noticia.html">Leer más</a></p>
+      </article>
+
+      <p><a href="./blog.html">Ver todas las noticias</a></p>
+    </section>
+  </main>
+
+  <!-- Footer común -->
+  <footer>
+    <p>© <span id="year"></span> Academia Conquer. Todos los derechos reservados.</p>
+    <p><a href="./aviso-legal.html">Aviso legal</a></p>
+  </footer>
+
+  <!-- JS mínimo opcional para el año -->
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

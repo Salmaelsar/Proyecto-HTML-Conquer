@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Detalle noticia - Academia Conquer</title>
+  <meta name="description" content="Detalle de la noticia sobre buenas prácticas de accesibilidad en la web." />
+  <meta name="robots" content="index, follow" />
+</head>
+<body>
+
+  <header>
+    <div>
+      <a href="./index.html" aria-label="Ir a la página de inicio">
+        <img src="./img/logo-conquer.png" alt="Logo Conquer" width="120" />
+      </a>
+    </div>
+    <nav aria-label="Menú principal">
+      <ul>
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./quienes-somos.html">Quiénes somos</a></li>
+        <li><a href="./cursos.html">Cursos</a></li>
+        <li><a href="./blog.html">Blog</a></li>
+        <li><a href="./registro.html">Registro</a></li>
+        <li><a href="./login.html">Login</a></li>
+        <li><a href="./contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <article>
+      <header>
+        <h1>Buenas prácticas de accesibilidad</h1>
+      </header>
+      <figure>
+        <img src="./img/noticia-accesibilidad.jpg" alt="Ilustración de accesibilidad web" width="100%" />
+        <figcaption>Accesibilidad para todos.</figcaption>
+      </figure>
+      <p>Contenido completo de la noticia...</p>
+    </article>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Academia Conquer. Todos los derechos reservados.</p>
+    <p><a href="./aviso-legal.html">Aviso legal</a></p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Registro - Academia Conquer</title>
+  <meta name="description" content="Formulario de registro de nuevos alumnos en la Academia Conquer." />
+  <meta name="robots" content="index, follow" />
+</head>
+<body>
+
+  <header>
+    <div>
+      <a href="./index.html" aria-label="Ir a la página de inicio">
+        <img src="./img/logo-conquer.png" alt="Logo Conquer" width="120" />
+      </a>
+    </div>
+    <nav aria-label="Menú principal">
+      <ul>
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./quienes-somos.html">Quiénes somos</a></li>
+        <li><a href="./cursos.html">Cursos</a></li>
+        <li><a href="./blog.html">Blog</a></li>
+        <li><a href="./registro.html">Registro</a></li>
+        <li><a href="./login.html">Login</a></li>
+        <li><a href="./contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Registro</h1>
+
+    <form action="#" method="post" enctype="multipart/form-data">
+      <fieldset>
+        <legend>Datos personales</legend>
+
+        <label>Nombre completo
+          <input type="text" name="nombre" required />
+        </label>
+
+        <label>Fecha de nacimiento
+          <input type="date" name="fecha_nacimiento" required />
+        </label>
+
+        <label>Email
+          <input type="email" name="email" required />
+        </label>
+
+        <label>Dirección
+          <input type="text" name="direccion" />
+        </label>
+
+        <label>Página web
+          <input type="url" name="web" placeholder="https://..." />
+        </label>
+
+        <label>Foto
+          <input type="file" name="foto" accept="image/*" />
+        </label>
+
+        <label>Biografía
+          <textarea name="bio" rows="5"></textarea>
+        </label>
+      </fieldset>
+
+      <button type="submit">Crear cuenta</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Academia Conquer. Todos los derechos reservados.</p>
+    <p><a href="./aviso-legal.html">Aviso legal</a></p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>

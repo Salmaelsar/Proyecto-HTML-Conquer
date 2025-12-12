@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Aviso legal - Academia Conquer</title>
+  <meta name="description" content="Aviso legal de la Academia Conquer. Información y regulación del sitio web." />
+  <meta name="robots" content="index, follow" />
+</head>
+<body>
+
+  <header>
+    <div>
+      <a href="./index.html">
+        <img src="./img/logo-conquer.png" alt="Logo Conquer" width="120" />
+      </a>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./quienes-somos.html">Quiénes somos</a></li>
+        <li><a href="./cursos.html">Cursos</a></li>
+        <li><a href="./blog.html">Blog</a></li>
+        <li><a href="./registro.html">Registro</a></li>
+        <li><a href="./login.html">Login</a></li>
+        <li><a href="./contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Aviso legal</h1>
+    <article>
+      <h2>Información legal</h2>
+      <p>Este es un texto de ejemplo de aviso legal para la academia.</p>
+    </article>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Academia Conquer. Todos los derechos reservados.</p>
+    <p><a href="./aviso-legal.html">Aviso legal</a></p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>

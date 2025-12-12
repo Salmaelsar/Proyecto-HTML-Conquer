@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Detalle curso HTML - Academia Conquer</title>
+  <meta name="description" content="Detalle del curso HTML desde cero de la Academia Conquer." />
+  <meta name="robots" content="index, follow" />
+</head>
+<body>
+
+  <header>
+    <div>
+      <a href="./index.html" aria-label="Ir a la página de inicio">
+        <img src="./img/logo-conquer.png" alt="Logo Conquer" width="120" />
+      </a>
+    </div>
+    <nav aria-label="Menú principal">
+      <ul>
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./quienes-somos.html">Quiénes somos</a></li>
+        <li><a href="./cursos.html">Cursos</a></li>
+        <li><a href="./blog.html">Blog</a></li>
+        <li><a href="./registro.html">Registro</a></li>
+        <li><a href="./login.html">Login</a></li>
+        <li><a href="./contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <article>
+      <header>
+        <h1>HTML desde cero</h1>
+      </header>
+      <figure>
+        <img src="./img/curso-html.jpg" alt="Portada del curso de HTML" width="100%" />
+        <figcaption>Curso introductorio de HTML.</figcaption>
+      </figure>
+      <p>En este curso aprenderás las bases de HTML y buenas prácticas semánticas.</p>
+    </article>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Academia Conquer. Todos los derechos reservados.</p>
+    <p><a href="./aviso-legal.html">Aviso legal</a></p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Contacto - Academia Conquer</title>
+  <meta name="description" content="Formulario y datos de contacto de la Academia Conquer." />
+  <meta name="robots" content="index, follow" />
+</head>
+<body>
+
+  <header>
+    <div>
+      <a href="./index.html" aria-label="Ir a la página de inicio">
+        <img src="./img/logo-conquer.png" alt="Logo Conquer" width="120" />
+      </a>
+    </div>
+    <nav aria-label="Menú principal">
+      <ul>
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./quienes-somos.html">Quiénes somos</a></li>
+        <li><a href="./cursos.html">Cursos</a></li>
+        <li><a href="./blog.html">Blog</a></li>
+        <li><a href="./registro.html">Registro</a></li>
+        <li><a href="./login.html">Login</a></li>
+        <li><a href="./contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Contacto</h1>
+
+    <section aria-labelledby="sec-datos">
+      <h2 id="sec-datos">Datos de contacto</h2>
+      <p>Email: <a href="mailto:prueba.@conquer.com">prueba@conquer.com</a></p>
+      <p>Teléfono: <a href="tel:+34123456789">+34 123 456 789</a></p>
+      <p>Dirección: Calle Aprender 123, Madrid</p>
+    </section>
+
+    <section aria-labelledby="sec-mapa">
+      <h2 id="sec-mapa">Dónde estamos</h2>
+      <iframe
+        title="Mapa de Google"
+        src="https://www.google.com/maps?q=Puerta+del+Sol,Madrid&output=embed"
+        width="100%" height="300" style="border:0;" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </section>
+
+    <section aria-labelledby="sec-form">
+      <h2 id="sec-form">Formulario de contacto</h2>
+      <form action="#" method="post">
+        <label>Nombre
+          <input type="text" name="nombre" required />
+        </label>
+
+        <label>Email
+          <input type="email" name="email" required />
+        </label>
+
+        <label>Asunto
+          <input type="text" name="asunto" />
+        </label>
+
+        <label>Mensaje
+          <textarea name="mensaje" rows="6" required></textarea>
+        </label>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Academia Conquer. Todos los derechos reservados.</p>
+    <p><a href="./aviso-legal.html">Aviso legal</a></p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
